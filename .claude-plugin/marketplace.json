@@ -1,12 +1,15 @@
 {
   "name": "polarispixels",
-  "owner": { "name": "Ryan Grissinger (Polaris Pixels)" },
+  "description": "Claude skills by Ryan Grissinger (Polaris Pixels).",
+  "owner": {
+    "name": "Ryan Grissinger (Polaris Pixels)"
+  },
   "plugins": [
     {
       "name": "docs-report-card",
       "source": "./",
       "description": "Grade, fix or scaffold a project's documentation so future you and coding agents can trust it. Weighted by project type, built on Diataxis.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ]
 }

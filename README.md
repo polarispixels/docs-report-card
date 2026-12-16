@@ -40,8 +40,8 @@ Use `.claude/skills/` inside a repository instead to share it with your team.
 ### Claude.ai and the Claude desktop app
 
 1. Download `docs-report-card.zip` from the [latest release](https://github.com/polarispixels/docs-report-card/releases/latest).
-2. Go to **Settings > Capabilities** and make sure Skills are turned on.
-3. Under **Skills**, choose **Upload skill** and select the zip.
+2. Go to **Settings > Plugins**.
+3. Choose **Add > Upload plugin** and select the zip.
 
 ## Use
 
